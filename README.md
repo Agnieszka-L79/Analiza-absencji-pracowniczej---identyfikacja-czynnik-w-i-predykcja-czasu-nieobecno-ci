@@ -1,7 +1,7 @@
 # Analiza absencji pracowniczej – identyfikacja czynników i predykcja czasu nieobecności
 
 - **Autor:** [Agnieszka Ludwiczak]
-- **Kierunek / Studia:** [Data Science-naliza baz danych od podstaw]
+- **Kierunek / Studia:** [Data Science-Analiza baz danych od podstaw]
 - **Opiekun:** [Natalia Piórkowska]
 - **Wersja Pythona:** Python 3.11+ (zweryfikowano na Python 3.13.0)
 - **Źródło danych:** *Absenteeism at work (Part I)*, UCI Machine Learning Repository (ID 445), licencja **CC BY 4.0** (`https://archive.ics.uci.edu/dataset/445/absenteeism-at-work`)
